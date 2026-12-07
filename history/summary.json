@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 1434,
-    "timeDay": 1712,
-    "timeWeek": 1377,
-    "timeMonth": 1438,
-    "timeYear": 1434,
+    "time": 1429,
+    "timeDay": 467,
+    "timeWeek": 1413,
+    "timeMonth": 1396,
+    "timeYear": 1429,
     "dailyMinutesDown": {
       "2026-08-08": 25
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 217,
-    "timeDay": 182,
-    "timeWeek": 203,
-    "timeMonth": 238,
-    "timeYear": 217,
+    "time": 218,
+    "timeDay": 315,
+    "timeWeek": 231,
+    "timeMonth": 243,
+    "timeYear": 218,
     "dailyMinutesDown": {
       "2026-08-08": 20
     }
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.unmiri.com.ico",
     "slug": "app-app-unmiri-com",
     "status": "up",
-    "uptime": "99.65%",
+    "uptime": "99.66%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.65%",
-    "time": 770,
-    "timeDay": 4185,
-    "timeWeek": 2966,
-    "timeMonth": 2979,
-    "timeYear": 770,
+    "uptimeYear": "99.66%",
+    "time": 785,
+    "timeDay": 3738,
+    "timeWeek": 3457,
+    "timeMonth": 3095,
+    "timeYear": 785,
     "dailyMinutesDown": {
       "2026-06-01": 634,
       "2026-05-31": 306
@@ -71,11 +71,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 749,
-    "timeDay": 481,
-    "timeWeek": 591,
-    "timeMonth": 828,
-    "timeYear": 749,
+    "time": 748,
+    "timeDay": 616,
+    "timeWeek": 627,
+    "timeMonth": 806,
+    "timeYear": 748,
     "dailyMinutesDown": {}
   }
 ]
